@@ -3,6 +3,8 @@
 Code for **Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models**  
 Mengqi Li, Xiao Li (The Chinese University of Hong Kong, Shenzhen)
 
+**Paper:** [Preprint PDF](paper.pdf) *(arXiv link coming soon)*
+
 <p align="center">
   <img src="assets/figure1.png" alt="Reads before the last saved write reshape the cache and can reverse which policy wins" width="100%">
 </p>
