@@ -17,6 +17,7 @@ authors = [
 keywords = ["looped-transformers", "kv-cache", "prefix-caching", "vllm", "llm-inference"]
 
 [project.urls]
+Paper = "https://arxiv.org/abs/2612.41143"
 Repository = "https://github.com/ElementQi/looped-kv"
 
 [project.optional-dependencies]

@@ -3,7 +3,7 @@
 Code for **Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models**  
 Mengqi Li, Xiao Li (The Chinese University of Hong Kong, Shenzhen)
 
-**Paper:** [Preprint PDF](paper.pdf) *(arXiv link coming soon)*
+**Paper:** [arXiv:2612.41143](https://arxiv.org/abs/2612.41143) | [PDF](https://arxiv.org/pdf/2612.41143)
 
 <p align="center">
   <img src="assets/figure1.png" alt="Reads before the last saved write reshape the cache and can reverse which policy wins" width="100%">
@@ -83,6 +83,19 @@ assert ro12.kv_bytes(16_384, 48, 16, 128) // (1024**3) == 24
 | `src/looped_kv/serving/rtr.py` | Cross-depth `CrossDepthOuro` (`private`, `rtr-ow`, `rtr-ro` FlashAttention) + `DepthWorker` adapter for vLLM V1 |
 | `experiments/` | CPU verification (`figure1.py`, `reader_writer.py`, `verify_theory.py`) and GPU runners (`evaluate.py`, `check_prefix.py`, `arloop.py`, `serve.py`) |
 | `tests/` | Unit tests for policy laws, depth policies, archived results, and Triton paged attention |
+
+## Citation
+
+If you find this work useful, please cite:
+
+```bibtex
+@article{li2026loopedkv,
+  title={Good Readers Can Be Poor Writers: {KV} Cache Reuse in Looped Language Models},
+  author={Li, Mengqi and Li, Xiao},
+  journal={arXiv preprint arXiv:2612.41143},
+  year={2026}
+}
+```
 
 ## License
 
